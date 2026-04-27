@@ -1,0 +1,20 @@
+micronaut:
+  application:
+    name: micronaut-img-resizer
+  server:
+    port: 10800
+#  datasources:
+#    default:
+#      url: jdbc:mariadb://localhost:3306/clinicapp
+#      driverClassName: org.mariadb.jdbc.Driver
+#      username: root
+#      password: descargar
+#      dialect: MYSQL
+
+image:
+  optimizer:
+    upload-path: C:/temp/uploads
+    max-size-mb: 1
+    target-quality: 0.8
+    target-width: 1920
+    target-height: 1080
